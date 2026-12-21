@@ -1,0 +1,23 @@
+本程序内置的 16 段叫声都来自 Wikimedia Commons（维基共享资源），已剪短并统一音量。
+
+dog1  汪汪汪·活泼        「Barking of a dog.ogg」  作者：Amada44  授权：CC BY-SA 3.0
+dog2  汪汪·稳重         「Barking of a dog 2.ogg」  作者：Amada44  授权：CC BY-SA 3.0
+dog3  汪！汪！·短促       「Perro ladrando.ogg」  作者：Armartinell  授权：CC BY-SA 4.0
+dog4  呜汪·低沉         「George vuf 1996.ogg」  作者：Broadbeer  授权：Public domain
+dog5  嗷呜～·嚎叫        「Jem howls.ogg」  作者：amethysta  授权：Public domain
+dog6  连串·兴奋         「A dog making noises and barking.flac」  作者：Amada44  授权：CC BY-SA 3.0
+dog7  远处·街上的狗       「Barking dog in Rome.ogg」  作者：Nicholas Gemini  授权：CC BY-SA 3.0
+dog8  凶凶·吵架         「Perros peleando.ogg」  作者：Armartinell  授权：CC BY-SA 4.0
+cat1  喵～·普通         「2015-11-24.νιαούρισμα.Νιάου.noise reduced.flac」  作者：Tsester  授权：CC0
+cat2  咪～·小母猫高音      「Maullido de gata hembra joven.ogg」  作者：George Miquilena  授权：CC0
+cat3  喵呜·低沉         「Felis silvestris catus.ogg」  作者：Jeanot  授权：CC BY-SA 2.5
+cat4  喵——·暹罗长音      「Meow of a Siamese cat - freemaster2.wav」  作者：freemaster2  授权：CC0
+cat5  喵↘·撒娇         「MeowUSA.wav」  作者：SalomeCzapiewski  授权：CC0
+cat6  喵·老录音         「Socks Clinton meow.wav」  作者：Unknown author; released by the William J. Clinton Presidential Library & Museum  授权：Public domain
+cat7  呼噜呼噜          「Whiskers' purr edit.ogg」  作者：Adam Cuerden, edited by X!  授权：Public domain
+cat8  喵喵·要吃的        「Weibliche Britisch Kurzhaar will Futter C1277 MIAUEN.wav」  作者：PantheraLeo1359531  授权：CC BY 4.0
+
+原始文件页面：https://commons.wikimedia.org/wiki/File:<上面引号里的文件名>
+CC BY / CC BY-SA 授权的声音按要求注明了作者；修改方式：截取片段、调整音量。
+
+也可以在「我的宠物」→「编辑」里用你自己的录音替换。
