@@ -7,7 +7,7 @@
 <p>
   <a href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Mac.dmg"><img src="https://img.shields.io/badge/%F0%9F%8D%8E%20%E8%8B%B9%E6%9E%9C%E7%94%B5%E8%84%91-%E7%82%B9%E5%87%BB%E4%B8%8B%E8%BD%BD-0A84FF?style=for-the-badge" alt="苹果电脑 点击下载" height="44"></a>
   &nbsp;
-  <a href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Windows.zip"><img src="https://img.shields.io/badge/%F0%9F%AA%9F%20Windows%20%E7%94%B5%E8%84%91-%E7%82%B9%E5%87%BB%E4%B8%8B%E8%BD%BD-00A4EF?style=for-the-badge" alt="Windows 电脑 点击下载" height="44"></a>
+  <a href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Windows.zip"><img src="https://img.shields.io/badge/%F0%9F%92%BB%20Windows%20%E7%94%B5%E8%84%91-%E7%82%B9%E5%87%BB%E4%B8%8B%E8%BD%BD-00A4EF?style=for-the-badge" alt="Windows 电脑 点击下载" height="44"></a>
   &nbsp;
   <a href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-All.zip"><img src="https://img.shields.io/badge/%F0%9F%93%A6%20%E4%B8%A4%E4%B8%AA%E9%83%BD%E8%A6%81-%E4%B8%80%E8%B5%B7%E4%B8%8B%E8%BD%BD-7048E8?style=for-the-badge" alt="两个都要 一起下载" height="44"></a>
 </p>
@@ -15,7 +15,7 @@
 > ⚠️ **不要点右上方绿色的「Code」按钮**，那里下载的是程序源代码，不是安装包。
 > 点上面的按钮就对了。也可以打开更简单的下载网页：**https://owenouadmin-debug.github.io/pet-water-reminder/**
 >
-> 用苹果电脑（屏幕左上角有苹果标志）的点 🍎；用 Windows 电脑的点 🪟；不确定就点 📦 两个都要。手机和平板用不了。
+> 用苹果电脑（屏幕左上角有苹果标志）的点 🍎；用 Windows 电脑的点 💻；不确定就点 📦 两个都要。手机和平板用不了。
 
 如果你觉得有意思，点一下页面右上角的 **⭐ Star** 支持一下，谢谢！
 
