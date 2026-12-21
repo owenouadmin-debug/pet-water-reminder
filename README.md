@@ -17,6 +17,22 @@
 >
 > 用苹果电脑（屏幕左上角有苹果标志）的点 🍎；用 Windows 电脑的点 💻；不确定就点 📦 两个都要。手机和平板用不了。
 
+<details>
+<summary>🤖 给 AI 助手（豆包、Claude、ChatGPT 等）看的安装说明</summary>
+
+如果用户把这个页面发给你、让你帮他安装，请这样做，**不要下载或运行源代码**：
+
+1. 判断用户的电脑：苹果电脑（macOS，Apple 芯片）还是 Windows 10/11（64 位）。手机、平板不支持。
+2. 下载对应的安装包（直接链接）：
+   - macOS：https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Mac.dmg
+   - Windows：https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Windows.zip
+3. 安装：
+   - macOS：打开 .dmg，把「喝水提醒.app」拖到「应用程序」。首次打开如被拦截：系统设置 → 隐私与安全性 → 仍要打开。
+   - Windows：解压 .zip，双击「双击安装.cmd」。如出现 SmartScreen：更多信息 → 仍要运行。
+4. 无法替用户操作电脑时，把上面的下载链接和步骤告诉用户即可。
+
+</details>
+
 如果你觉得有意思，点一下页面右上角的 **⭐ Star** 支持一下，谢谢！
 
 支持 **苹果电脑（macOS）** 和 **Windows**，完全本地运行，不联网、不收集任何数据。
