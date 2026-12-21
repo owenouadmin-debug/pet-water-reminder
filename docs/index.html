@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>喝水提醒 · 让猫猫狗狗提醒你喝水</title>
+<meta name="description" content="免费的喝水提醒软件：你家的猫和狗会弹出来叫一声，提醒你喝水。支持苹果电脑和 Windows，可换成自家宠物的照片、名字和叫声。">
+<style>
+  :root { --blue:#1C7ED6; --bg:#F4F9FF; --ink:#212529; --muted:#868E96; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 36px 20px 60px; }
+  h1 { font-size: 34px; margin: 0 0 6px; color: var(--blue); }
+  .sub { font-size: 18px; color:#495057; margin: 0 0 22px; }
+  .pets { display:flex; gap:14px; margin: 8px 0 26px; flex-wrap: wrap; }
+  .pet { text-align:center; font-size:14px; }
+  .pet img { width:72px; height:72px; border-radius:50%; display:block; margin-bottom:4px; }
+  .pet small { color: var(--muted); display:block; }
+  .card { background:#fff; border-radius:16px; padding:22px; box-shadow:0 2px 14px rgba(28,126,214,.10); margin-bottom: 22px; }
+  .card h2 { margin: 0 0 6px; font-size: 22px; }
+  .hint { color:#495057; margin: 0 0 16px; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  a.btn { display:inline-flex; flex-direction:column; justify-content:center; text-decoration:none; color:#fff; border-radius:12px; padding:14px 22px; min-width: 220px; font-size:20px; font-weight:700; }
+  a.btn span { font-size:13px; font-weight:400; opacity:.9; }
+  .mac { background:#0A84FF; } .win { background:#0078D4; } .all { background:#7048E8; }
+  a.btn.rec { outline: 4px solid #FFD43B; outline-offset: 2px; }
+  .tag { display:none; color:#E67700; font-weight:700; margin-bottom:10px; }
+  .mobile { display:none; background:#FFF3BF; border-radius:12px; padding:14px 16px; margin-bottom:16px; }
+  ol { padding-left: 22px; margin: 6px 0; }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 680px) { .two { grid-template-columns: 1fr; } a.btn { width:100%; } }
+  .shots { display:flex; gap:14px; flex-wrap:wrap; }
+  .shots img { width: calc(50% - 7px); border-radius:10px; box-shadow:0 1px 8px rgba(0,0,0,.12); background:#fff; }
+  .star { display:inline-block; margin-top: 8px; padding:8px 16px; border-radius:20px; background:#212529; color:#fff; text-decoration:none; font-weight:700; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 30px; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>🐾 喝水提醒</h1>
+  <p class="sub">让你家的猫猫狗狗提醒你喝水。到点了，它们会弹出来、叫一声，催你去喝一口。免费，不联网。</p>
+
+  <div class="pets">
+    <div class="pet"><img src="pipi.png" alt="皮皮">皮皮<small>狸花猫</small></div>
+    <div class="pet"><img src="shafa.png" alt="沙发">沙发<small>黑猫</small></div>
+    <div class="pet"><img src="xiaojizai.png" alt="小鸡仔">小鸡仔<small>橘白猫</small></div>
+    <div class="pet"><img src="plato.png" alt="柏拉图">柏拉图<small>狗狗</small></div>
+  </div>
+
+  <div class="card">
+    <h2>⬇️ 下载</h2>
+    <div class="mobile" id="mobile">📱 你现在用的是手机或平板，这个软件只能装在<b>电脑</b>上。<br>把这个网址发到电脑上打开就行：<b>owenouadmin-debug.github.io/pet-water-reminder</b></div>
+    <div class="tag" id="tag"></div>
+    <p class="hint">屏幕左上角有<b>苹果标志</b>的是苹果电脑；左下角有 <b>Windows 开始按钮</b>的是 Windows 电脑。不确定就下载「两个都要」。</p>
+    <div class="btns">
+      <a class="btn mac" id="b-mac" href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Mac.dmg">🍎 苹果电脑版<span>PetWaterReminder-Mac.dmg · 约 27 MB</span></a>
+      <a class="btn win" id="b-win" href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-Windows.zip">🪟 Windows 版<span>PetWaterReminder-Windows.zip · 约 29 MB</span></a>
+      <a class="btn all" href="https://github.com/owenouadmin-debug/pet-water-reminder/releases/latest/download/PetWaterReminder-All.zip">📦 两个都要<span>PetWaterReminder-All.zip · 约 56 MB</span></a>
+    </div>
+  </div>
+
+  <div class="two">
+    <div class="card">
+      <h2>🍎 苹果电脑怎么装</h2>
+      <ol>
+        <li>双击下载的 <b>.dmg</b> 文件；</li>
+        <li>把「喝水提醒」拖进「应用程序」；</li>
+        <li>第一次打开被拦住：打开「系统设置」→「隐私与安全性」，往下找到喝水提醒，点「仍要打开」。</li>
+      </ol>
+      <small style="color:var(--muted)">适用于 M1 及以后的苹果芯片 Mac。</small>
+    </div>
+    <div class="card">
+      <h2>🪟 Windows 怎么装</h2>
+      <ol>
+        <li>在下载的 <b>.zip</b> 上点右键 →「全部解压缩」；</li>
+        <li>打开解压出来的文件夹，双击「双击安装」；</li>
+        <li>出现「Windows 已保护你的电脑」：点「更多信息」→「仍要运行」。</li>
+      </ol>
+      <small style="color:var(--muted)">适用于 Windows 10 / 11（64 位）。</small>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>✨ 还能 DIY 成你家的宠物</h2>
+    <p class="hint">放 1～8 只猫狗，换照片、名字、台词；8 个狗叫 + 8 个猫叫任选，也能用你自己录的声音。</p>
+    <div class="shots">
+      <img src="popup.png" alt="提醒弹窗">
+      <img src="pets.png" alt="我的宠物">
+      <img src="editor.png" alt="编辑宠物">
+      <img src="history.png" alt="喝水记录">
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>⭐ 喜欢的话，帮忙点个 Star</h2>
+    <p class="hint">打开项目主页，点右上角的 ☆ Star（需要登录 GitHub）。这是对作者和四只小家伙最大的鼓励！</p>
+    <a class="star" href="https://github.com/owenouadmin-debug/pet-water-reminder">去 GitHub 点 Star →</a>
+  </div>
+
+  <footer>
+    程序免费开源（MIT）。叫声录音来自 Wikimedia Commons，出处见
+    <a href="https://github.com/owenouadmin-debug/pet-water-reminder/blob/main/%E5%A3%B0%E9%9F%B3%E6%9D%A5%E6%BA%90.txt">声音来源</a>。
+    · <a href="https://github.com/owenouadmin-debug/pet-water-reminder">项目主页</a>
+  </footer>
+</div>
+<script>
+  var ua = navigator.userAgent, tag = document.getElementById('tag');
+  var mobile = /iPhone|iPad|iPod|Android|Mobile/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (mobile) {
+    document.getElementById('mobile').style.display = 'block';
+  } else if (/Mac/i.test(ua)) {
+    tag.textContent = '👇 看起来你用的是苹果电脑，点蓝色的「苹果电脑版」就行';
+    tag.style.display = 'block';
+    document.getElementById('b-mac').classList.add('rec');
+  } else if (/Windows/i.test(ua)) {
+    tag.textContent = '👇 看起来你用的是 Windows 电脑，点「Windows 版」就行';
+    tag.style.display = 'block';
+    document.getElementById('b-win').classList.add('rec');
+  }
+</script>
+</body>
+</html>
