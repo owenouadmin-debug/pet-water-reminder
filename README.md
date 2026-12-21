@@ -15,8 +15,8 @@
 
 | 系统 | 下载哪个 | 怎么装 |
 |---|---|---|
-| 苹果电脑（M1 及以后的苹果芯片） | `喝水提醒-苹果版.dmg` | 双击打开，把「喝水提醒」拖进「应用程序」 |
-| Windows 10 / 11（64 位） | `喝水提醒-Windows版.zip` | 右键 →「全部解压缩」，双击里面的「双击安装」 |
+| 苹果电脑（M1 及以后的苹果芯片） | [`PetWaterReminder-Mac.dmg`](../../releases/latest/download/PetWaterReminder-Mac.dmg) | 双击打开，把「喝水提醒」拖进「应用程序」 |
+| Windows 10 / 11（64 位） | [`PetWaterReminder-Windows.zip`](../../releases/latest/download/PetWaterReminder-Windows.zip) | 右键 →「全部解压缩」，双击里面的「双击安装」 |
 
 > **第一次打开被拦住？** 这个小程序没有花钱买签名，系统会提示一下，不是病毒。
 > - **苹果**：打开「系统设置」→「隐私与安全性」，往下找到「喝水提醒」，点「仍要打开」。
